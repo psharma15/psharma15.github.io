@@ -4,7 +4,5 @@ title: "Contact"
 excerpt: "Contact me"
 author_profile: true
 ---
-You can reach me through:
-* E-mail: sharmapragya.sp@gmail.com, and
-* LinkedIn: [pragyasharma15](http://www.linkedin.com/in/pragyasharma15)
+The best way to reach me is a message on LinkedIn: [pragyasharma15](https://www.linkedin.com/in/pragyasharma15)
 
